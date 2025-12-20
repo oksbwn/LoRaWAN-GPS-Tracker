@@ -15,6 +15,7 @@ void os_getDevKey(u1_t * buf) { memcpy_P(buf, APPKEY, 16);}
 int displayUpdateInterval = 60; // In seconds
 int loraDataPublishInterval = 300; //In Seconds
 
-// SoftwareSerial Pins, used to connect the PZEM module
-int softRxPin = 13;
-int softTxPin = 21;
+// SoftwareSerial Pins, used to connect the GPS Module
+// GPS Serial Pins (UART2)
+int gpsRxPin = 12;   // RX from GPS TX
+int gpsTxPin = 13;   // TX to GPS RX
